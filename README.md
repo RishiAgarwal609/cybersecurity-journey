@@ -9,8 +9,8 @@ Build strong cybersecurity foundations (programming, Linux, networking, web basi
 
 | Phase | Topic | Status |
 |---|---|---|
-| 0 | Setup (Python, VS Code, Linux, accounts) | Not started |
-| 1 | Python basics | Not started |
+| 0 | Setup (Python, VS Code, Linux, accounts) | Done |
+| 1 | Python basics | In Progress |
 | 2 | Linux | Not started |
 | 3 | Python scripting | Not started |
 | 4 | Networking | Not started |
