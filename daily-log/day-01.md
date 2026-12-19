@@ -1,14 +1,16 @@
-# Day 01 - YYYY-MM-DD
+# Day 01 - 2026-12-18
 
 ## What I studied
-- (fill this in)
+- Functions & Variables (Python)
 
-## What I learned (in my own words)
-- (fill this in)
+## What I learned 
+- i learned about return values, variables, strings,  
 
 ## Practice / code / commands I tried
-```
-```
+-- name = input("What's you name: ")
+   print("Hi,", name)
+
+-- 
 
 ## What was hard or confusing
 -
@@ -16,4 +18,4 @@
 ## Tomorrow
 -
 
-Time spent: X hours
+Time spent: 1.5 hours
