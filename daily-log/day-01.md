@@ -4,18 +4,19 @@
 - Functions & Variables (Python)
 
 ## What I learned 
-- i learned about return values, variables, strings,  
+- i learned about return values, variables, strings,  parameters
 
 ## Practice / code / commands I tried
--- name = input("What's you name: ")
+-- # Get user's name and Clean it
+   name = input("What's you name: ").strip().title()
+
+   # Print user's name saying Hi
    print("Hi,", name)
 
--- 
-
 ## What was hard or confusing
--
+- Separators
 
 ## Tomorrow
--
+- Will Continue Functions & Variables
 
 Time spent: 1.5 hours
