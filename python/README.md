@@ -1,6 +1,7 @@
 # Python Notes
 
-Course: Udemy Python Masterclass
+Course: Learn Python Programming Masterclass (Udemy)
+Instructors: Tim Buchalka and Jean-Paul Roberts
 
 ## Course progress
 - [x] Section 1: Getting started (6/6)
