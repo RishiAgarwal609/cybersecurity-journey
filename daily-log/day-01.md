@@ -1,6 +1,6 @@
 # Day 01 - Python setup and first programs
 
-Date: YYYY-MM-DD  (replace with the real date)
+Date: 2026-12-24
 
 ## What I studied
 Udemy Python Masterclass:
@@ -26,9 +26,9 @@ print("Line 1\nLine 2")
 ```
 
 ## What was hard or confusing
-- (write one honest line here)
+- Learning about various compltely whole different things like /t or /n was slightly confusing at first but it was managable.
 
 ## Tomorrow
 - Continue Section 3 (lecture 21 onward)
 
-Time spent: X hours
+Time spent: 1.5 hours
