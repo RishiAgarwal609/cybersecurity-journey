@@ -1,13 +1,15 @@
 # Python Notes
-Notes and practice programs from CS50P / Automate the Boring Stuff.
 
-## Topics
-- [ ] Variables, input/output
-- [ ] if/else
-- [ ] Loops
-- [ ] Functions
-- [ ] Lists, dictionaries, strings
-- [ ] Files and error handling
+Course: Udemy Python Masterclass
+
+## Course progress
+- [x] Section 1: Getting started (6/6)
+- [x] Section 2: Setting up the Python environment (9/9)
+- [ ] Section 3: Python fundamentals (8/30)
+
+## Notes
+- [01 - Setup and environment](01-setup-and-environment.md)
+- [02 - Print, strings and escape characters](02-print-and-strings.md)
 
 ## Mini projects
 - [ ] Number guessing game
