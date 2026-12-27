@@ -1,6 +1,6 @@
 # Day 02 - Variables, numbers and string slicing
 
-Date: YYYY-MM-DD  (replace with the real date)
+Date: 2026-12-27  (replace with the real date)
 
 ## What I studied
 Udemy: Learn Python Programming Masterclass, Section 3 (lectures 21 to 30)
@@ -81,15 +81,25 @@ print(17 // 5)          # whole number result
 print(17 % 5)           # remainder
 print("Hello"[1:4])     # ell
 ```
-(Add the exercises you actually did here.)
+a = 24
+b = 6
+
+print(a + b)     #9
+print(a - b)     #-3
+print(a * b)     #18    
+print(a / b)     #0.5 Gives Float Type
+print(a // b)    #0
+print(a % b)     #3
+print(a ** b)    #729
+print()
+for i in range(1, a // b):
+    print(i) 
 
 ## What was hard or confusing
-- (write one honest line, for example slicing with a step or negative numbers)
+- Some Arithmetic Operators were confusing like // and % and ** 
 
-## In my own words
-(Explain the difference between `/` and `//` and what `[1:4]` does, in 3 or 4 sentences.)
 
 ## Tomorrow
 - Continue Section 3 (lecture 31 onward)
 
-Time spent: X hours
+Time spent: 1.4 hours
