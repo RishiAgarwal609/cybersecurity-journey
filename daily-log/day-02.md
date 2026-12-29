@@ -1,6 +1,6 @@
 # Day 02 - Variables, numbers and string slicing
 
-Date: 2026-12-27  (replace with the real date)
+Date: 2026-12-27 
 
 ## What I studied
 Udemy: Learn Python Programming Masterclass, Section 3 (lectures 21 to 30)
