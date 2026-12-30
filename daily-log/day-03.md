@@ -1,6 +1,6 @@
 # Day 03 - Slicing tricks and string formatting
 
-Date: YYYY-MM-DD  (replace with the real date)
+Date:2026-12-30  
 
 ## What I studied
 Udemy: Learn Python Programming Masterclass, Section 3 (lectures 31 to 40)
@@ -85,13 +85,21 @@ print("%.2f" % 3.14159)
 ```
 
 ## Practice / code I tried
-(Paste the exercises and code you actually wrote today.)
+age = int(input("Age: "))
+if age >= 18:
+    print(f"Since You are above {age}, you are eligible to vote.")
+
+else:
+    print(f"Since You are under {age}, you are not eligible to vote.")
+
 
 ## What was hard or confusing
-- (write one honest line, for example slicing backwards or format alignment)
+- Actually String Formatting was Confusing at first but with practise it was managaebale.
 
 ## In my own words
 (Explain what `[::-1]` does and why you would pick an f-string over `.format()`, in 3 or 4 sentences.)
+[::-1] - It prints the whole string backwards from ending to starting without leaving any character.
+I would pick f-string over .format() because it is easy and have very less chances to make mistakes.
 
 ## Tomorrow
 - Start the next section of the course
