@@ -1,4 +1,4 @@
 # Projects
-- [ ] Password strength checker
+- [ ] Personal intro card
 - [ ] Caesar cipher tool
-- [ ] Simple port scanner (own devices only)
+- [ ] Simple calculator
